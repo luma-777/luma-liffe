@@ -1,3 +1,3 @@
-# Spremembe ob uvozu 2026-12-09T18:00+00:00
+# Spremembe ob uvozu 2026-12-10T19:51+00:00
 
 - Brez sprememb.
